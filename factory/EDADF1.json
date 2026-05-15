@@ -1,0 +1,15 @@
+{
+	"name": "EDADF1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "07d63bd0-a625-45d7-9c3e-8f7c35997322",
+		"tenantId": "e0d69d7d-6dbc-4434-88d9-326c833d8cb3"
+	}
+}

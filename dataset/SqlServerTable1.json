@@ -1,0 +1,125 @@
+{
+	"name": "SqlServerTable1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "SqlServer1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [
+			{
+				"name": "Id",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Username",
+				"type": "nvarchar"
+			},
+			{
+				"name": "Email",
+				"type": "nvarchar"
+			},
+			{
+				"name": "EmailToRevalidate",
+				"type": "nvarchar"
+			},
+			{
+				"name": "SystemName",
+				"type": "nvarchar"
+			},
+			{
+				"name": "BillingAddress_Id",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "ShippingAddress_Id",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "CustomerGuid",
+				"type": "uniqueidentifier"
+			},
+			{
+				"name": "AdminComment",
+				"type": "nvarchar"
+			},
+			{
+				"name": "IsTaxExempt",
+				"type": "bit"
+			},
+			{
+				"name": "AffiliateId",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "VendorId",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "HasShoppingCartItems",
+				"type": "bit"
+			},
+			{
+				"name": "RequireReLogin",
+				"type": "bit"
+			},
+			{
+				"name": "FailedLoginAttempts",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "CannotLoginUntilDateUtc",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "Active",
+				"type": "bit"
+			},
+			{
+				"name": "Deleted",
+				"type": "bit"
+			},
+			{
+				"name": "IsSystemAccount",
+				"type": "bit"
+			},
+			{
+				"name": "LastIpAddress",
+				"type": "nvarchar"
+			},
+			{
+				"name": "CreatedOnUtc",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "LastLoginDateUtc",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "LastActivityDateUtc",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "RegisteredInStoreId",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "Customer"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
